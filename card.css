@@ -1,0 +1,35 @@
+.curiosity-card,.curiosity-card *{box-sizing:border-box}.curiosity-card{font-family:Arial,sans-serif}.curiosity-card { position:relative; width:1040px; height:780px; background:#fff; color:#000; margin:0; overflow:hidden; }
+.curiosity-card .topline { position:absolute; top:56px; left:56px; right:56px; display:flex; justify-content:space-between; align-items:center; }
+.curiosity-card .collection { font-size:20px; font-weight:700; letter-spacing:3px; }
+.curiosity-card .number { font-size:20px; }
+.curiosity-card .rule { position:absolute; left:56px; right:56px; height:2px; background:#000; }
+.curiosity-card .rule.top { top:103px; }
+.curiosity-card .rule.bottom { top:675px; }
+.curiosity-card .copy { position:absolute; left:56px; top:174px; width:526px; }
+.curiosity-card h1 { font-family:Georgia,serif; font-weight:400; font-size:55px; line-height:1.09; margin:0; letter-spacing:-.7px; }
+.curiosity-card .body { font-size:27px; line-height:1.42; margin:30px 0 0; }
+.curiosity-card .glossary { font-size:22px; line-height:1.35; margin:20px 0 0; }
+.curiosity-card .art { position:absolute; left:612px; top:154px; width:372px; height:456px; display:flex; align-items:center; justify-content:center; }
+.curiosity-card .art img { display:block; width:100%; height:100%; object-fit:contain; filter:grayscale(1) contrast(1.1); }
+.curiosity-card .art[data-art="rabbit"] img { filter:grayscale(1) invert(1) contrast(1.1); }
+.curiosity-card .art[data-art="sun"] img { filter:grayscale(1) brightness(2.8) contrast(1.65); }
+.curiosity-card .art[data-art="seahorse"] img { filter:grayscale(1) contrast(1.6); }
+.curiosity-card .art[data-art="douglass"] { overflow:hidden; }
+.curiosity-card .art[data-art="douglass"] img { transform:scale(2.25); transform-origin:50% 44%; }
+.curiosity-card .art[data-art="lafontaine"], .curiosity-card .art[data-art="pascal"], .curiosity-card .art[data-art="voltaire"], .curiosity-card .art[data-art="descartes"] { overflow:hidden; }
+.curiosity-card .art[data-art="lafontaine"] img, .curiosity-card .art[data-art="pascal"] img, .curiosity-card .art[data-art="voltaire"] img { transform:scale(1.55); filter:grayscale(1) brightness(1.12) contrast(1.4); }
+.curiosity-card .art[data-art="descartes"] img { transform:scale(1.5); filter:grayscale(1) brightness(1.12) contrast(1.3); }
+.curiosity-card .art[data-art="moliere"] img { filter:grayscale(1) brightness(1.15) contrast(1.55); }
+.curiosity-card .art[data-art="hugo"] { overflow:hidden; }
+.curiosity-card .art[data-art="hugo"] img { transform:scale(2.9); transform-origin:50% 43%; filter:grayscale(1) brightness(1.12) contrast(1.35); }
+.curiosity-card .category { position:absolute; left:56px; top:620px; font-size:17px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+.curiosity-card .footer { position:absolute; left:56px; right:56px; top:698px; display:flex; justify-content:space-between; gap:35px; }
+.curiosity-card .source { font-size:17px; line-height:1.45; width:490px; }
+.curiosity-card .source .label { display:block; font-size:13px; letter-spacing:2px; margin-bottom:5px; }
+.curiosity-card .credit { width:365px; text-align:right; font-size:15px; line-height:1.45; }
+.curiosity-card .credit .license { display:block; font-size:13px; margin-top:5px; }
+.curiosity-card.quote .copy { top:170px; width:568px; }
+.curiosity-card.quote h1 { font-size:49px; line-height:1.17; white-space:pre-line; }
+.curiosity-card.quote .author { margin-top:32px; font-size:24px; font-weight:700; }
+.curiosity-card.quote .work { margin-top:10px; font-family:Georgia,serif; font-size:22px; line-height:1.3; font-style:italic; }
+.curiosity-card.quote .art { left:668px; width:316px; }

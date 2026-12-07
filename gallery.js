@@ -15,10 +15,11 @@ let group = 'all';
 function update() {
   const input = normalize(query.value).trim();
   const terms = input.split(/\s+/).filter(Boolean);
-  const number = /^\d{1,2}$/.test(input) ? input.padStart(2, '0') : null;
+  const number = /^\d{1,3}$/.test(input) ? input.padStart(2, '0') : null;
   let visible = 0;
   for (const [card, searchable] of index) {
-    const matchesGroup = group === 'all' || card.dataset.group === group;
+    const matchesGroup = group === 'all' || card.dataset.group === group
+      || (group === 'draft' && card.dataset.draft === 'true');
     const matchesQuery = number ? card.dataset.number === number : terms.every((term) => searchable.includes(term));
     card.hidden = !(matchesGroup && matchesQuery);
     if (!card.hidden) visible++;
@@ -37,4 +38,8 @@ for (const button of filters) {
   });
 }
 query.addEventListener('input', update);
+document.querySelector('.review-link a')?.addEventListener('click', () => {
+  query.value = '';
+  filters.find(button => button.dataset.filter === 'draft').click();
+});
 controls.hidden = false;

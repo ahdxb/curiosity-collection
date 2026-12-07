@@ -66,11 +66,20 @@ button, input { font: inherit; }
 .preview {
   border: 1px solid #cec8bb;
   background: white;
+  position: relative;
+  container-type: inline-size;
 }
 .preview > img {
   display: block;
   width: 100%;
   height: auto;
+}
+.preview > .card-date {
+  position: absolute;
+  top: 5.384615cqw;
+  right: 5.384615cqw;
+  font: 400 1.923077cqw/normal Arial, sans-serif;
+  color: #000;
 }
 .card-link .preview { transition: box-shadow .18s ease, border-color .18s ease; }
 .card-link:hover .preview, .card-link:focus-visible .preview {
